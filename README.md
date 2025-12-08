@@ -105,15 +105,13 @@ mvn spring-boot:run
 
 ## 🧪 Exemple d’endpoint
 
-### GET `/api/v1/products`
+### GET `/api/client`
 
 ```json
 [
   {
     "id": 1,
-    "name": "Produit A",
-    "price": 15000,
-    "quantity": 10
+    "email": "azerty@gmail.com"
   }
 ]
 ```
